@@ -8,6 +8,7 @@ public class Main {
         int a = sc.nextInt();
         int b = sc.nextInt();
 
-        System.out.println(a > b ? a : b);
+        int maxnum = a > b ? a : b;
+        System.out.println(maxnum);
     }
 }
